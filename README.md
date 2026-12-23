@@ -20,3 +20,10 @@
 - [EbookHub](https://huain12.github.io/ebook-store/)
 - [URL Shortener](https://huain12.github.io/url-shortener/)
 - [Bold Text Generator](https://huain12.github.io/bold-text-generator/)
+
+- [Trending](https://huain12.github.io/trending/)
+- [Winter Decor](https://huain12.github.io/winter-decor/)
+- [Husain Digital Services](https://huain12.github.io/husain-digital-services/)
+
+
+
