@@ -26,3 +26,4 @@
 - [Husain Digital Services](https://huain12.github.io/husain-digital-services/)
 - [Fix My Speaker](https://huain12.github.io/fix-my-speaker/)
 - [PlayArcade](https://huain12.github.io/play-arcade/)
+- [WordGuess Arena](https://huain12.github.io/wordguess/)
