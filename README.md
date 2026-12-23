@@ -24,6 +24,4 @@
 - [Trending](https://huain12.github.io/trending/)
 - [Winter Decor](https://huain12.github.io/winter-decor/)
 - [Husain Digital Services](https://huain12.github.io/husain-digital-services/)
-
-
-
+- [Fix My Speaker](https://huain12.github.io/fix-my-speaker/)
