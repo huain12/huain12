@@ -40,3 +40,5 @@
 
 - [TeamShuffle](https://huain12.github.io/teamshuffle/)
 - [PassForge](https://huain12.github.io/passforge/)
+
+- [NumberPick](https://huain12.github.io/numberpick/)
