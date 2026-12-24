@@ -37,3 +37,5 @@
 - [Dice Roll](https://huain12.github.io/diceroll/)
 
 - [FlipCoin](https://huain12.github.io/flipcoin/)
+
+- [TeamShuffle](https://huain12.github.io/teamshuffle/)
