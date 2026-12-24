@@ -29,3 +29,4 @@
 - [WordGuess Arena](https://huain12.github.io/wordguess/)
 
 - [E-Card Maker](https://huain12.github.io/ecard-maker/)
+- [Who Pays the Bill](https://huain12.github.io/who-pays-bill/)
