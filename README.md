@@ -32,3 +32,4 @@
 - [Who Pays the Bill](https://huain12.github.io/who-pays-bill/)
 
 - [BingoCraft](https://huain12.github.io/bingocraft/)
+- [SpinChoice](https://huain12.github.io/spinchoice/)
