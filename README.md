@@ -33,3 +33,5 @@
 
 - [BingoCraft](https://huain12.github.io/bingocraft/)
 - [SpinChoice](https://huain12.github.io/spinchoice/)
+
+- [Dice Roll](https://huain12.github.io/diceroll/)
