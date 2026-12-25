@@ -54,3 +54,5 @@
 - [PDF Tools Hub](https://huain12.github.io/pdf-tools/)
 
 - [QR Tools Hub](https://huain12.github.io/qr-tools/)
+
+- [Temp Mail](https://huain12.github.io/temp-mail/)
