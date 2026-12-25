@@ -58,3 +58,5 @@
 - [Temp Mail](https://huain12.github.io/temp-mail/)
 
 - [Video Tools Hub](https://huain12.github.io/video-tools/)
+
+- [Email Tools](https://huain12.github.io/email-tools/)
