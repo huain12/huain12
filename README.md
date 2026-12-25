@@ -52,3 +52,5 @@
 - [Sheet Tools](https://huain12.github.io/sheet-tools/)
 
 - [PDF Tools Hub](https://huain12.github.io/pdf-tools/)
+
+- [QR Tools Hub](https://huain12.github.io/qr-tools/)
