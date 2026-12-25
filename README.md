@@ -42,3 +42,5 @@
 - [PassForge](https://huain12.github.io/passforge/)
 
 - [NumberPick](https://huain12.github.io/numberpick/)
+
+- [Text Tools](https://huain12.github.io/text-tools/)
