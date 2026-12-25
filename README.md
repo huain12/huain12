@@ -44,3 +44,4 @@
 - [NumberPick](https://huain12.github.io/numberpick/)
 
 - [Text Tools](https://huain12.github.io/text-tools/)
+- [Audio Tools](https://huain12.github.io/audio-tools/)
