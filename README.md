@@ -62,3 +62,22 @@
 - [Video Tools Hub](https://huain12.github.io/video-tools/)
 
 - [Email Tools](https://huain12.github.io/email-tools/)
+
+
+## New Websites
+
+- [HTML Tools](https://huain12.github.io/html-tools/)
+- [HTML Utility Tools](https://huain12.github.io/html-utility-tools/)
+- [HTML Generator Tools](https://huain12.github.io/html-generator-tools/)
+- [HTML Pro Generators](https://huain12.github.io/html-pro-generators/)
+- [HTML Design Generators](https://huain12.github.io/html-design-generators/)
+- [HTML Media Tools](https://huain12.github.io/html-media-tools/)
+- [HTML Layout Tools](https://huain12.github.io/html-layout-tools/)
+- [HTML SEO Tools](https://huain12.github.io/html-seo-tools/)
+- [HTML Developer Tools](https://huain12.github.io/html-developer-tools/)
+- [HTML Security Tools](https://huain12.github.io/html-security-tools/)
+- [HTML Components Tools](https://huain12.github.io/html-components-tools/)
+- [HTML Layout Generator](https://huain12.github.io/html-layout-generator/)
+- [HTML Table Data Tools](https://huain12.github.io/html-table-data-tools/)
+- [Image Utility Hub](https://huain12.github.io/image-utility-hub/)
+- [Advanced SMTP Tools](https://huain12.github.io/advanced-smtp-tools/)
